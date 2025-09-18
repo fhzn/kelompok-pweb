@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Daftar Kuliah - Selamat Datang</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Selamat Datang di Pendaftaran Universitas</h1>
+    <p class="intro">
+      <span class="biru">Silahkan login</span> 
+      <span class="hijau">Isi data Anda</span> dibawah ini
+    </p>
+
+    <div class="logo-container">
+      <img src="download.png"   alt="Logo 1" />
+      <img src="ugm.jpg"   alt="Logo 2" />
+      <img src="ind.png"  alt="Logo 3" />
+    </div>
+
+    <h3>Universitas Pilihan:</h3>
+    <ul class="list">
+      <li>UGM</li>
+      <li>UNI</li>
+      <li>ITB</li>
+    </ul>
+
+    <h3>Pilih Jurusan yang diminati:</h3>
+    <ul class="list">
+      <li>Teknik</li>
+      <li>Teknik Informatika</li>
+      <li>Komunikasi</li>
+      <li>Psikologi</li>
+    </ul>
+
+    <form action="data.html" method="GET">
+      <label for="username">Username:</label>
+      <input type="text" id="username" name="username" required />
+
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password" required />
+
+      <button type="submit">Login</button>
+    </form>
+  </div>
+</body>
+</html>
